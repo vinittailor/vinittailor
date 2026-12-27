@@ -33,6 +33,8 @@ Flutter is where I go deepest, and code I wrote is merged into Flutter's main re
 | :--- | :--- |
 | **Experience** | 4+ years, from architecture to store release |
 | **Languages** | <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift"/> |
+| **AI I build** | Agents, RAG, function calling, MCP servers, on-device models<br/><img src="https://img.shields.io/badge/Gemini_API-4F6BD8?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/> <img src="https://img.shields.io/badge/MCP-24292F?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol"/> <img src="https://img.shields.io/badge/TensorFlow_Lite-C75B00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow Lite"/> |
+| **AI I code with** | <img src="https://img.shields.io/badge/Claude_Code-B8573A?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/> <img src="https://img.shields.io/badge/Cursor-24292F?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor"/> |
 | **Strongest in** | Flutter, app performance, real-time systems, native Android and iOS integration |
 | **Education** | B.Tech in Information Technology, UKA Tarsadia University |
 
@@ -164,7 +166,8 @@ Client apps I built or contributed to. App names and trademarks belong to their 
 | Mobile | Flutter, Dart, Kotlin, Swift (Method Channels), Jetpack Compose, Android XML |
 | Architecture and state | Clean Architecture, MVVM, MVI, GetX, BLoC/Cubit, Provider, Riverpod |
 | Real-time and data | WebSocket, WebRTC, Firebase, Hive, SQFlite, ObjectBox, Dio, REST, JWT/OAuth |
-| AI | Gemini API (RAG, function calling), on-device TFLite, Claude, Cursor |
+| AI features | Gemini API, agents, function calling, RAG, vector search (ObjectBox), MCP servers, on-device TFLite, LLM-as-judge tests |
+| AI-assisted coding | Claude Code, Cursor, Antigravity, ChatGPT |
 | Backend | Node.js, Python, Express, Laravel, PostgreSQL, Prisma, Redis, Socket.io, Docker |
 | Developer tooling | VS Code extensions, JetBrains plugins, Flutter DevTools extensions, MCP servers, CLIs, npm and pub.dev packages |
 | Testing | Unit, widget and golden tests, API contract tests |
